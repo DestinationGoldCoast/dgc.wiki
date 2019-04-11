@@ -1,0 +1,71 @@
+* hook_before_html
+	* After the opening `<body>` tag.
+	* File: header.php
+
+* hook_before_header
+	* Before the opening `<header>` tag.
+	* File: header.php
+
+* hook_top_header
+	* After the opening `<header>` tag.
+	* File: header.php
+
+* hook_bottom_header
+	* Before the closing `</header>` tag.
+	* File: header.php
+
+* hook_after_header
+	* After the closing `</header>` tag.
+	* File: header.php
+
+* hook_before_content
+	* Before the opening `<div id="content">` tag.
+	* File: header.php
+
+* hook_top_content
+	* After the opening `<div id="content">` tag.
+	* File: header.php
+
+* hook_bottom_content
+	* Before the closing id="content" `</div>` tag.
+	* File: footer.php
+
+* hook_after_content
+	* After the closing id="content" `</div>` tag.
+	* File: footer.php
+
+* hook_before_aside
+	* Before the opening `<aside>` tag.
+	* File: sidebar.php
+
+* hook_top_aside
+	* After the opening `<aside>` tag.
+	* File: sidebar.php
+
+* hook_bottom_aside
+	* Before the closing `</aside>` tag.
+	* File: sidebar.php
+
+* hook_after_aside
+	* After the closing `</aside>` tag.
+	* File: sidebar.php
+
+* hook_before_footer
+	* Before opening `<footer>` tag.
+	* File: footer.php
+
+* hook_top_footer
+	* After opening `<footer>` tag.
+	* File: footer.php
+
+* hook_bottom_footer
+	* Before closing `</footer>` tag.
+	* File: footer.php
+
+* hook_after_footer
+	* After closing `</footer>` tag.
+	* File: footer.php
+
+* hook_after_html
+	* Before the closing `</body>` tag.
+	* File: footer.php
