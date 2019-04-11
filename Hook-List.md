@@ -54,7 +54,6 @@
 * hook_before_aside
 	* Before the opening `<aside>` tag.
 	* File: sidebar.php
-
 * hook_top_aside
 	* After the opening `<aside>` tag.
 	* File: sidebar.php
