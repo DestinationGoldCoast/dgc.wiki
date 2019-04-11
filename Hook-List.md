@@ -27,6 +27,24 @@
 	* After the opening `<div id="content">` tag.
 	* File: header.php
 
+## Content
+### Page Header / Title
+* hook_before_page_header
+	* Before the opening `<header>` tag that wraps a page title.
+	* File:  404.php, archive.php, content.php, content-none.php, content-page.php, content-search.php, index.php, search.php
+
+* hook_top_page_header
+	* After the opening `<header>` tag that wraps a page title.
+	* File:  404.php, archive.php, content.php, content-none.php, content-page.php, content-search.php, index.php, search.php
+
+* hook_bottom_page_header
+	* Before the closing `</header>` tag that wraps a page title.
+	* File:  404.php, archive.php, content.php, content-none.php, content-page.php, content-search.php, index.php, search.php
+
+* hook_after_page_header
+	* After the closing `</header>` tag that wraps a page title.
+	* File:  404.php, archive.php, content.php, content-none.php, content-page.php, content-search.php, index.php, search.php
+
 ## Sidebar / Aside
 * hook_before_aside
 	* Before the opening `<aside>` tag.
