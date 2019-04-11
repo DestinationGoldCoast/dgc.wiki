@@ -1,3 +1,5 @@
+There are built in hooks to help with the seperation of view and functionality. A hook allows you to 'hook' a function to a location in the html. This can be done with the [add_action()](https://developer.wordpress.org/reference/functions/add_action/) function.
+
 ## Header
 * hook_before_html
 	* After the opening `<body>` tag.
