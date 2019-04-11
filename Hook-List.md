@@ -1,3 +1,4 @@
+## Header
 * hook_before_html
 	* After the opening `<body>` tag.
 	* File: header.php
@@ -26,14 +27,7 @@
 	* After the opening `<div id="content">` tag.
 	* File: header.php
 
-* hook_bottom_content
-	* Before the closing id="content" `</div>` tag.
-	* File: footer.php
-
-* hook_after_content
-	* After the closing id="content" `</div>` tag.
-	* File: footer.php
-
+## Sidebar / Aside
 * hook_before_aside
 	* Before the opening `<aside>` tag.
 	* File: sidebar.php
@@ -49,6 +43,15 @@
 * hook_after_aside
 	* After the closing `</aside>` tag.
 	* File: sidebar.php
+
+## Footer
+* hook_bottom_content
+	* Before the closing id="content" `</div>` tag.
+	* File: footer.php
+
+* hook_after_content
+	* After the closing id="content" `</div>` tag.
+	* File: footer.php
 
 * hook_before_footer
 	* Before opening `<footer>` tag.
