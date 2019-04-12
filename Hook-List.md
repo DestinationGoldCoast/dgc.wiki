@@ -24,6 +24,20 @@ There are built in hooks to help with the seperation of view and functionality. 
 	* File: header.php
 
 ## Content
+### Page / Post Main
+* hook_before_page_main
+	* Before the opening `<main>` tag.
+	* File: 404.php, archive.php, index.php, page.php, page_sidebar_left.php, page_sidebar_right.php, single.php
+* hook_top_page_main
+	* After the opening `<main>` tag.
+	* File: 404.php, archive.php, index.php, page.php, page_sidebar_left.php, page_sidebar_right.php, single.php
+* hook_bottom_page_main
+	* Before the closing `<main>` tag.
+	* File: 404.php, archive.php, index.php, page.php, page_sidebar_left.php, page_sidebar_right.php, single.php
+* hook_after_page_main
+	* After the closing `<main>` tag.
+	* File: 404.php, archive.php, index.php, page.php, page_sidebar_left.php, page_sidebar_right.php, single.php
+
 ### Page / Post Header Title
 * hook_before_page_header
 	* Before the opening `<header>` tag that wraps a page title.
